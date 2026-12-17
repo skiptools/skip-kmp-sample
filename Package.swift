@@ -9,8 +9,8 @@ let package = Package(
         .library(name: "SkipKMPSample", type: .dynamic, targets: ["SkipKMPSample"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "0.9.3"),
-        .package(url: "https://source.skip.tools/skip-foundation.git", from: "0.7.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "0.9.3"),
+        .package(url: "https://github.com/skiptools/skip-foundation.git", from: "0.7.0")
     ],
     targets: [
         .target(name: "SkipKMPSample", dependencies: [
